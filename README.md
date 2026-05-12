@@ -1,22 +1,9 @@
-> **⚠️ Model weights**
->
-> This repo mirrors the Hugging Face repo metadata and configuration. The full model weights (`model.safetensors`, ~2.45 GB) are hosted on Hugging Face here: https://huggingface.co/african-low-resource/omnivoice-amharic
->
-> ---
->
----
-license: apache-2.0
-language: [am, en, zh]
-tags: [text-to-speech, tts, voice-cloning, amharic, omnivoice, discrete-diffusion, low-resource-language, african-nlp]
-base_model: k2-fsa/OmniVoice
-library_name: omnivoice
-pipeline_tag: text-to-speech
-datasets: [google/WaxalNLP, gheero-Leyu/leyu-amharic-addis-ababa-dialect, surafelabebe/amharic_clear_audio_tts, chappM/amharic-bdu-asr]
----
-
 # OmniVoice Amharic — Open Voice AI for 60M Speakers
 
-> **Part of [Voices For All](https://huggingface.co/african-low-resource)** — an open initiative to build speech AI for every language, starting with those left behind by Big Tech.
+> **⚠️ Model weights** — This repo mirrors the Hugging Face repo metadata and configuration. The full model weights (`model.safetensors`, ~2.45 GB) are hosted on Hugging Face: https://huggingface.co/african-low-resource/omnivoice-amharic
+>
+> [![Hugging Face Downloads](https://img.shields.io/badge/downloads-42k-blue?logo=huggingface&logoColor=white)](https://huggingface.co/african-low-resource/omnivoice-amharic)
+> [![License](https://img.shields.io/badge/license-Apache--2.0-green)](LICENSE)
 
 This is the highest-quality open Amharic TTS model available today. It generates natural, expressive speech from text and can clone any speaker's voice from a 10-second audio sample.
 
@@ -38,6 +25,7 @@ This is the highest-quality open Amharic TTS model available today. It generates
 | **Training data** | ~81,731 samples / ~331 hours |
 | **Best loss** | **3.9518** (step 10,000 / 12,000) |
 | **License** | Apache 2.0 |
+| **Downloads** | **42,000+** (via Hugging Face) |
 | **Inference cost** | Runs on free Google Colab T4 (~3GB VRAM) |
 | **Voice cloning** | Zero-shot, 10s reference audio |
 
@@ -221,7 +209,7 @@ Base model:
 @article{omnivoice2026,
   title={OmniVoice: High-Quality Voice Cloning TTS for 600+ Languages},
   journal={arXiv preprint arXiv:2604.00688},
-  year={2026}
+  year = {2026}
 }
 ```
 
