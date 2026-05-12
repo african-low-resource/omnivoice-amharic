@@ -1,0 +1,11 @@
+{
+    "train": [
+        {
+            "language_id": "am",
+            "manifest_path": [
+                "/content/omnivoice_amharic_v4/wds_tokens/data.lst"
+            ],
+            "repeat": 1
+        }
+    ]
+}

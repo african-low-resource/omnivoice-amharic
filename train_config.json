@@ -1,0 +1,53 @@
+{
+    "output_dir": "/content/omnivoice_amharic_v4/output",
+    "data_config": "/content/omnivoice_amharic_v4/config/data_config.json",
+    "llm_name_or_path": "Qwen/Qwen3-0.6B",
+    "audio_vocab_size": 1025,
+    "audio_mask_id": 1024,
+    "num_audio_codebook": 8,
+    "audio_codebook_weights": [
+        8,
+        8,
+        6,
+        6,
+        4,
+        4,
+        2,
+        2
+    ],
+    "drop_cond_ratio": 0.1,
+    "prompt_ratio_range": [
+        0.0,
+        0.3
+    ],
+    "mask_ratio_range": [
+        0.0,
+        1.0
+    ],
+    "language_ratio": 0.8,
+    "use_pinyin_ratio": 0.0,
+    "instruct_ratio": 0.0,
+    "only_instruct_ratio": 0.0,
+    "resume_from_checkpoint": "/content/omnivoice_amharic_v4/output/checkpoint-4200",
+    "init_from_checkpoint": null,
+    "learning_rate": 2e-05,
+    "weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "steps": 12000,
+    "seed": 42,
+    "lr_scheduler_type": "cosine",
+    "warmup_type": "ratio",
+    "warmup_ratio": 0.01,
+    "warmup_steps": 0,
+    "batch_tokens": 28672,
+    "gradient_accumulation_steps": 1,
+    "num_workers": 2,
+    "mixed_precision": "bf16",
+    "allow_tf32": true,
+    "use_deepspeed": false,
+    "deepspeed_config": null,
+    "logging_steps": 10,
+    "eval_steps": 120,
+    "save_steps": 200,
+    "keep_last_n_checkpoints": 1
+}
